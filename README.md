@@ -1,7 +1,7 @@
 #Certificates
 # 🎓 Certifications & Workshops
 
-This repository contains details of my completed internships and workshops along with their certificates.
+This repository contains my professional certifications and internship achievements that demonstrate my technical skills and continuous learning.
 
 ---
 
@@ -69,5 +69,73 @@ Successfully attended a **2-Day Cybersecurity Workshop** conducted by **Cyberthr
 - Understanding real-world cyber threats
 - Basic vulnerability awareness
 - Importance of secure digital practices
+
+📜 Certificate uploaded in this repository.
+---
+
+# 🐍 Cisco – Python Essentials 1
+
+## 📌 Certification Overview
+Successfully completed **Python Essentials 1** from Cisco Networking Academy.
+
+This certification provided a strong foundation in core Python programming concepts.
+
+## 🏢 Organization
+Cisco Networking Academy
+
+## 💻 Skills Covered
+- Python Syntax & Structure
+- Variables & Data Types
+- Operators
+- Conditional Statements
+- Loops
+- Functions
+- Basic Debugging
+
+## 🎯 Outcome
+Developed strong fundamentals in Python programming and problem-solving.
+
+📜 Certificate uploaded in this repository.
+
+---
+
+# 🐍 Cisco – Python Essentials 2
+
+## 📌 Certification Overview
+Successfully completed **Python Essentials 2** from Cisco Networking Academy.
+
+This course focused on advanced Python concepts and practical implementation.
+
+## 💻 Skills Covered
+- Object-Oriented Programming (OOP)
+- Modules & Packages
+- File Handling
+- Exceptions & Error Handling
+- Advanced Data Structures
+- Working with APIs (if covered)
+
+## 🎯 Outcome
+Enhanced my ability to build structured and scalable Python applications.
+
+📜 Certificate uploaded in this repository.
+
+---
+
+# 🗄 Oracle – Database Management System (DBMS) Certification
+
+## 📌 Certification Overview
+Successfully completed **Oracle DBMS Certification**, gaining strong knowledge in database management and SQL.
+
+## 💻 Skills Covered
+- Database Concepts
+- ER Models
+- Normalization
+- SQL Queries (SELECT, INSERT, UPDATE, DELETE)
+- Joins
+- Constraints
+- Database Design
+
+## 🎯 Outcome
+Improved understanding of relational databases and backend data management.
 
 📜 Certificate uploaded in this repository.
