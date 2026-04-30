@@ -1,25 +1,22 @@
-# Certificates
-My virtual Internship Certificates and Details 
-# 🏆 Eduskills Virtual Internship – Python Full Stack
+#Certificates
+# 🎓 Certifications & Workshops
+
+This repository contains details of my completed internships and workshops along with their certificates.
+
+---
+
+# 🏆 Eduskills – Python Full Stack Virtual Internship
 
 ## 📌 Internship Overview
-
-I successfully completed a **Virtual Internship in Python Full Stack Development** offered by **Eduskills**.
+Successfully completed a **Virtual Internship in Python Full Stack Development** offered by **Eduskills**.
 
 This internship provided hands-on experience in developing full-stack web applications using Python and modern web technologies.
 
----
-
 ## 🏢 Organization
-**Eduskills**
+Eduskills
 
 ## 📅 Duration
-27 February 2026 – 23 Mar 2026
-
-## 📜 Certification
-Certificate of Completion uploaded in this repository.
-
----
+27 February 2026 - 23 March 2026
 
 ## 💻 Skills & Technologies Learned
 
@@ -30,45 +27,47 @@ Certificate of Completion uploaded in this repository.
 
 ### 🔹 Backend
 - Python
-- Django 
-- REST APIs
+- Django / Flask
 
 ### 🔹 Database
-- MySQL 
+- MySQL / SQLite
 
-### 🔹 Tools & Platforms
+### 🔹 Tools
 - Git & GitHub
 - VS Code
 - Python
 - HTML,CSS
 
----
-
 ## 🚀 Key Learnings
-
 - Built dynamic full-stack web applications
-- Connected frontend with backend using APIs
-- Implemented database integration
-- Improved debugging and problem-solving skills
-- Understood real-world development workflow
+- Integrated frontend with backend
+- Worked with databases
+- Improved problem-solving and debugging skills
+
+📜 Certificate uploaded in this repository.
 
 ---
 
-## 📂 Projects / Tasks Completed
+# 🛡 Cyberthreya – Cybersecurity Workshop
 
-- Developed web-based applications using Python
-- Created responsive frontend interfaces
-- Implemented backend logic and database connectivity
-- Deployed and tested applications
+## 📌 Workshop Overview
+Successfully attended a **2-Day Cybersecurity Workshop** conducted by **Cyberthreya**.
 
----
+## 📅 Date
+7 January 2026
 
-## 🌟 Outcome
+## 🔐 Topics Covered
+- Introduction to Cybersecurity
+- Ethical Hacking Basics
+- Network Security Fundamentals
+- Types of Cyber Attacks
+- Phishing & Social Engineering
+- Password Security & Encryption
+- Cyber Hygiene Practices
 
-This internship strengthened my understanding of full-stack development and enhanced my practical coding skills using Python-based technologies.
+## 🎯 Key Takeaways
+- Understanding real-world cyber threats
+- Basic vulnerability awareness
+- Importance of secure digital practices
 
----
-
-## 📎 Certificate
-
-The internship completion certificate is available in this repository.
+📜 Certificate uploaded in this repository.
